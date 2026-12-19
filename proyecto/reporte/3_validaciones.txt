@@ -1,0 +1,13 @@
+leer_pedido | {"pedido_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_pedido | {"pedido_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_pedido | {"pedido_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_pedido | {"pedido_id": "P-1; DROP TABLE pedidos"} | ✔ la herramienta la rechazó con un error claro
+leer_pedido | {"pedido_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+estimar_prioridad_pedido | {"pedido_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+estimar_prioridad_pedido | {"pedido_id": "P-999"} | ✔ la herramienta la rechazó con un error claro
+consultar_clima_entrega | {"ciudad": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_clima_entrega | {"ciudad": "12345; DROP"} | ✔ la herramienta la rechazó con un error claro
+consultar_clima_entrega | {"ciudad": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+enviar_comprobante_correo | {"destinatario": "no-es-un-correo", "asunto": "hola", "cuerp | ✔ la herramienta la rechazó con un error claro

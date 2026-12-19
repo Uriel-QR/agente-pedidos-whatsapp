@@ -1,0 +1,15 @@
+👤 Tú: ¿Cuál es la versión más reciente de langgraph en PyPI y qué dice la documentación sobre agregar memoria a un agente?
+🔧 Herramienta llamada: buscar_documentacion({"consulta": "versión más reciente de langgraph en PyPI y cómo agregar memoria a un agente"})
+   ↳ {"error": "El servidor MCP no respondió (HTTPStatusError: no se pudo usar el servidor MCP (tras 2 intentos)). No inventes información."}
+🤖 Agente: Lo siento, en este momento no puedo acceder a la documentación técnica para verificar la versión de LangGraph o los detalles sobre la implementación de memoria, ya que el servidor de documentación no está respondiendo. Te recomiendo consultar directamente el sitio oficial de [LangChain/LangGraph](https://www.langchain.com/langgraph) para obtener la información más actualizada.
+
+👤 Tú: Recuerda que prefiero respuestas cortas y en español.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"valor": "respuestas cortas y en español", "clave": "preferencia_respuesta"})
+   ↳ {"guardado": "preferencia_respuesta"}
+🤖 Agente: Entendido, recordaré responder de forma corta y en español. ¿En qué puedo ayudarte hoy?
+
+👤 Tú: En otra conversación: ¿qué recuerdas de mí?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"preferencia_respuesta": "respuestas cortas y en español"}
+🤖 Agente: Recuerdo que prefieres respuestas cortas y en español.
+
